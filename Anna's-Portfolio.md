@@ -5,3 +5,5 @@ Here is my documentation.
 | col1 | col2 | col3 |
 --- | --- | ---
 | col1 text | col2 text | col3 text |
+
+![This is the statement grid](https://github.com/AnnaKov2020/user-assistace-anna-kov/blob/main/27072022_03.png)
